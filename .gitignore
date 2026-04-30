@@ -1,3 +1,48 @@
-.env*
-/venv/
-/alembic/
+### Python ###
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.toast
+.buildpath
+.project
+.settings/
+
+### Ambientes Virtuais ###
+include/
+lib/
+bin/
+share/
+pyvenv.cfg
+.venv/
+venv/
+ENV/
+
+### Variáveis de Ambiente (Segurança!) ###
+.env
+.env.*
+!.env.example
+
+### Banco de Dados & Migrations ###
+# Ignora o banco SQLite local se houver
+*.db
+*.sqlite3
+
+# Alembic: Geralmente NÃO ignoramos a pasta /alembic/ inteira, 
+# pois as versões de migração (versions/) precisam estar no Git.
+# Ignoramos apenas arquivos temporários e de log.
+alembic/enviroment.pyc 
+# Se você realmente quer ignorar tudo do alembic (raro):
+# /alembic/
+
+### IDEs ###
+.vscode/
+.idea/
+*.swp
+*.swo
